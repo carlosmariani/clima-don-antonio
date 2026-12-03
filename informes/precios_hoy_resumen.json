@@ -1,9 +1,9 @@
 {
-  "fecha_str": "2 de diciembre de 2026",
-  "fecha_iso": "2026-12-02",
+  "fecha_str": "3 de diciembre de 2026",
+  "fecha_iso": "2026-12-03",
   "dias_atraso": 0,
   "n_cotizaciones": 22,
-  "texto_resumen": "Hoy se relevaron <b>22 cotizaciones</b> en el MCBA para tus productos. 6 cotizaciones bajaron, 2 subieron y 4 se mantuvieron estables respecto al día hábil anterior.",
+  "texto_resumen": "Hoy se relevaron <b>22 cotizaciones</b> en el MCBA para tus productos. 8 cotizaciones bajaron, 1 subieron y 5 se mantuvieron estables respecto al día hábil anterior.",
   "productos_top": [
     {
       "especie": "TOMATE",
@@ -11,8 +11,8 @@
       "procedencia": "SALTA",
       "envase": "cajón",
       "kg_bulto": 5.0,
-      "precio": 6000.0,
-      "variacion": 0.0
+      "precio": 5000.0,
+      "variacion": -16.666666666666664
     },
     {
       "especie": "TOMATE",
@@ -20,8 +20,8 @@
       "procedencia": "BS. AS. *",
       "envase": "cajón",
       "kg_bulto": 18.0,
-      "precio": 52000.0,
-      "variacion": null
+      "precio": 50500.0,
+      "variacion": -17.857142857142858
     },
     {
       "especie": "TOMATE",
@@ -29,8 +29,8 @@
       "procedencia": "BS. AS. *",
       "envase": "cajón",
       "kg_bulto": 18.0,
-      "precio": 33000.0,
-      "variacion": 91.66666666666666
+      "precio": 31666.666666666668,
+      "variacion": -46.34146341463415
     },
     {
       "especie": "PIMIENTO",
@@ -38,8 +38,8 @@
       "procedencia": "SALTA",
       "envase": "cajón",
       "kg_bulto": 10.0,
-      "precio": 22000.0,
-      "variacion": -29.629629629629626
+      "precio": 20600.0,
+      "variacion": -39.285714285714285
     },
     {
       "especie": "PEPINO",
@@ -48,7 +48,7 @@
       "envase": "cajón",
       "kg_bulto": 18.0,
       "precio": 11000.0,
-      "variacion": -8.333333333333332
+      "variacion": 0.0
     },
     {
       "especie": "BERENJENA",
@@ -56,8 +56,8 @@
       "procedencia": "SALTA",
       "envase": "cajón",
       "kg_bulto": 12.0,
-      "precio": 9500.0,
-      "variacion": -26.923076923076923
+      "precio": 9000.0,
+      "variacion": -5.263157894736842
     },
     {
       "especie": "ZAPALLITO",
@@ -66,7 +66,7 @@
       "envase": "cajón",
       "kg_bulto": 12.0,
       "precio": 10000.0,
-      "variacion": 5.263157894736842
+      "variacion": 0.0
     },
     {
       "especie": "ZAPALLITO",
@@ -74,8 +74,8 @@
       "procedencia": "BS. AS. *",
       "envase": "cajón",
       "kg_bulto": 12.0,
-      "precio": 10000.0,
-      "variacion": 0.0
+      "precio": 11000.0,
+      "variacion": 10.0
     },
     {
       "especie": "ZAPALLO",
@@ -83,8 +83,8 @@
       "procedencia": "SALTA",
       "envase": "bolsa",
       "kg_bulto": 20.0,
-      "precio": 35000.0,
-      "variacion": 0.0
+      "precio": 32000.0,
+      "variacion": -8.571428571428571
     },
     {
       "especie": "ZAPALLO",
@@ -92,8 +92,8 @@
       "procedencia": "SALTA",
       "envase": "bolsa",
       "kg_bulto": 18.0,
-      "precio": 21500.0,
-      "variacion": -16.666666666666664
+      "precio": 21000.0,
+      "variacion": -13.043478260869565
     },
     {
       "especie": "CHOCLO",
@@ -102,7 +102,7 @@
       "envase": "cajón",
       "kg_bulto": 15.0,
       "precio": 10000.0,
-      "variacion": -37.5
+      "variacion": 0.0
     },
     {
       "especie": "CHAUCHA",
@@ -110,8 +110,8 @@
       "procedencia": "BS. AS. *",
       "envase": "TT",
       "kg_bulto": 10.0,
-      "precio": 9500.0,
-      "variacion": 1.0638297872340425
+      "precio": 9000.0,
+      "variacion": -5.263157894736842
     },
     {
       "especie": "CHAUCHA",
@@ -120,7 +120,7 @@
       "envase": "TT",
       "kg_bulto": 10.0,
       "precio": 8000.0,
-      "variacion": null
+      "variacion": 0.0
     },
     {
       "especie": "CHAUCHA",
@@ -129,138 +129,138 @@
       "envase": "TT",
       "kg_bulto": 10.0,
       "precio": 9000.0,
-      "variacion": -10.0
+      "variacion": 0.0
     }
   ],
   "clima_48h": [
     {
       "zona": "Orán",
       "provincia": "Salta",
-      "tmax": 24.0,
-      "tmin": 20.0,
-      "lluvia_mm": 14.7,
-      "prob_lluvia": 78,
-      "tmax_pasado": 23.5,
-      "tmin_pasado": 19.6,
-      "lluvia_pasado": 3.2,
-      "prob_lluvia_pasado": 35,
+      "tmax": 22.9,
+      "tmin": 19.4,
+      "lluvia_mm": 11.3,
+      "prob_lluvia": 86,
+      "tmax_pasado": 26.5,
+      "tmin_pasado": 20.2,
+      "lluvia_pasado": 7.8,
+      "prob_lluvia_pasado": 45,
       "alerta": null
     },
     {
       "zona": "Pichanal",
       "provincia": "Salta",
-      "tmax": 24.6,
-      "tmin": 20.2,
-      "lluvia_mm": 16.1,
-      "prob_lluvia": 78,
-      "tmax_pasado": 24.9,
-      "tmin_pasado": 19.3,
-      "lluvia_pasado": 1.9,
-      "prob_lluvia_pasado": 35,
+      "tmax": 23.9,
+      "tmin": 19.6,
+      "lluvia_mm": 6.8,
+      "prob_lluvia": 86,
+      "tmax_pasado": 27.2,
+      "tmin_pasado": 20.3,
+      "lluvia_pasado": 3.2,
+      "prob_lluvia_pasado": 45,
       "alerta": null
     },
     {
       "zona": "Colonia Santa Rosa",
       "provincia": "Salta",
-      "tmax": 22.2,
-      "tmin": 18.1,
-      "lluvia_mm": 12.4,
-      "prob_lluvia": 96,
-      "tmax_pasado": 21.6,
-      "tmin_pasado": 17.2,
-      "lluvia_pasado": 1.7,
-      "prob_lluvia_pasado": 43,
-      "alerta": null
+      "tmax": 21.6,
+      "tmin": 17.3,
+      "lluvia_mm": 11.4,
+      "prob_lluvia": 100,
+      "tmax_pasado": 24.6,
+      "tmin_pasado": 18.9,
+      "lluvia_pasado": 20.9,
+      "prob_lluvia_pasado": 78,
+      "alerta": "🌧️ Lluvia intensa (21 mm)"
     },
     {
       "zona": "General Pizarro",
       "provincia": "Salta",
-      "tmax": 20.0,
-      "tmin": 15.5,
-      "lluvia_mm": 4.2,
-      "prob_lluvia": 82,
-      "tmax_pasado": 21.2,
-      "tmin_pasado": 15.5,
-      "lluvia_pasado": 0.3,
-      "prob_lluvia_pasado": 12,
+      "tmax": 19.5,
+      "tmin": 15.6,
+      "lluvia_mm": 7.1,
+      "prob_lluvia": 80,
+      "tmax_pasado": 23.9,
+      "tmin_pasado": 16.9,
+      "lluvia_pasado": 2.7,
+      "prob_lluvia_pasado": 25,
       "alerta": null
     },
     {
       "zona": "Apolinario Saravia",
       "provincia": "Salta",
-      "tmax": 23.9,
-      "tmin": 19.1,
-      "lluvia_mm": 9.8,
-      "prob_lluvia": 49,
-      "tmax_pasado": 25.9,
-      "tmin_pasado": 19.7,
+      "tmax": 25.1,
+      "tmin": 20.6,
+      "lluvia_mm": 0.3,
+      "prob_lluvia": 51,
+      "tmax_pasado": 29.0,
+      "tmin_pasado": 20.4,
       "lluvia_pasado": 0,
-      "prob_lluvia_pasado": 8,
+      "prob_lluvia_pasado": 10,
       "alerta": null
     },
     {
       "zona": "Yuto",
       "provincia": "Jujuy",
-      "tmax": 24.6,
-      "tmin": 19.5,
-      "lluvia_mm": 3.3,
-      "prob_lluvia": 87,
-      "tmax_pasado": 25.0,
-      "tmin_pasado": 18.7,
-      "lluvia_pasado": 0.5,
-      "prob_lluvia_pasado": 29,
+      "tmax": 22.7,
+      "tmin": 19.1,
+      "lluvia_mm": 5.7,
+      "prob_lluvia": 90,
+      "tmax_pasado": 27.2,
+      "tmin_pasado": 20.0,
+      "lluvia_pasado": 11.2,
+      "prob_lluvia_pasado": 77,
       "alerta": null
     },
     {
       "zona": "Fraile Pintado",
       "provincia": "Jujuy",
-      "tmax": 24.1,
-      "tmin": 19.0,
-      "lluvia_mm": 2.0,
-      "prob_lluvia": 74,
-      "tmax_pasado": 25.2,
-      "tmin_pasado": 18.1,
-      "lluvia_pasado": 2.6,
-      "prob_lluvia_pasado": 63,
+      "tmax": 23.1,
+      "tmin": 17.9,
+      "lluvia_mm": 3.5,
+      "prob_lluvia": 90,
+      "tmax_pasado": 24.9,
+      "tmin_pasado": 18.4,
+      "lluvia_pasado": 3.8,
+      "prob_lluvia_pasado": 52,
       "alerta": null
     },
     {
       "zona": "Chalicán",
       "provincia": "Jujuy",
-      "tmax": 24.2,
-      "tmin": 19.4,
-      "lluvia_mm": 0.7,
-      "prob_lluvia": 74,
+      "tmax": 24.1,
+      "tmin": 18.6,
+      "lluvia_mm": 1.3,
+      "prob_lluvia": 90,
       "tmax_pasado": 25.9,
-      "tmin_pasado": 18.6,
-      "lluvia_pasado": 1.9,
-      "prob_lluvia_pasado": 63,
+      "tmin_pasado": 19.6,
+      "lluvia_pasado": 1.4,
+      "prob_lluvia_pasado": 52,
       "alerta": null
     },
     {
       "zona": "Aguas Calientes",
       "provincia": "Jujuy",
-      "tmax": 16.5,
+      "tmax": 17.2,
       "tmin": 13.0,
-      "lluvia_mm": 7.8,
-      "prob_lluvia": 98,
-      "tmax_pasado": 17.6,
-      "tmin_pasado": 12.5,
-      "lluvia_pasado": 3.9,
-      "prob_lluvia_pasado": 76,
+      "lluvia_mm": 5.3,
+      "prob_lluvia": 100,
+      "tmax_pasado": 20.0,
+      "tmin_pasado": 14.3,
+      "lluvia_pasado": 1.2,
+      "prob_lluvia_pasado": 62,
       "alerta": null
     },
     {
       "zona": "Santa Clara",
       "provincia": "Jujuy",
-      "tmax": 21.0,
-      "tmin": 16.3,
-      "lluvia_mm": 12.1,
-      "prob_lluvia": 98,
-      "tmax_pasado": 18.7,
-      "tmin_pasado": 15.5,
-      "lluvia_pasado": 10.5,
-      "prob_lluvia_pasado": 94,
+      "tmax": 18.3,
+      "tmin": 15.7,
+      "lluvia_mm": 15.5,
+      "prob_lluvia": 100,
+      "tmax_pasado": 22.1,
+      "tmin_pasado": 16.4,
+      "lluvia_pasado": 9.2,
+      "prob_lluvia_pasado": 84,
       "alerta": null
     }
   ],
@@ -270,12 +270,20 @@
       "provincia": "Salta",
       "alertas": [
         {
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
+          "severidad": "MEDIA",
+          "valor": "22 mm",
+          "detalle": "22 mm en el día",
+          "fecha": "2026-12-08"
+        },
+        {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "52 km/h",
-          "detalle": "Ráfagas hasta 52 km/h",
-          "fecha": "2026-12-09"
+          "valor": "41 km/h",
+          "detalle": "Ráfagas hasta 41 km/h",
+          "fecha": "2026-12-08"
         }
       ]
     },
@@ -284,12 +292,34 @@
       "provincia": "Salta",
       "alertas": [
         {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
           "severidad": "MEDIA",
-          "valor": "53 km/h",
-          "detalle": "Ráfagas hasta 53 km/h",
-          "fecha": "2026-12-09"
+          "valor": "27 mm",
+          "detalle": "27 mm en el día",
+          "fecha": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "zona": "Colonia Santa Rosa",
+      "provincia": "Salta",
+      "alertas": [
+        {
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
+          "severidad": "MEDIA",
+          "valor": "21 mm",
+          "detalle": "21 mm en el día",
+          "fecha": "2026-12-05"
+        },
+        {
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
+          "severidad": "MEDIA",
+          "valor": "25 mm",
+          "detalle": "25 mm en el día",
+          "fecha": "2026-12-08"
         }
       ]
     },
@@ -301,17 +331,9 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
-          "fecha": "2026-12-07"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-08"
+          "valor": "48 km/h",
+          "detalle": "Ráfagas hasta 48 km/h",
+          "fecha": "2026-12-09"
         }
       ]
     },
@@ -320,19 +342,27 @@
       "provincia": "Salta",
       "alertas": [
         {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "49 km/h",
+          "detalle": "Ráfagas hasta 49 km/h",
+          "fecha": "2026-12-08"
+        },
+        {
           "tipo": "Lluvia intensa",
           "icono": "🌧️",
           "severidad": "MEDIA",
-          "valor": "25 mm",
-          "detalle": "25 mm en el día",
-          "fecha": "2026-12-08"
+          "valor": "41 mm",
+          "detalle": "41 mm en el día",
+          "fecha": "2026-12-09"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "47 km/h",
-          "detalle": "Ráfagas hasta 47 km/h",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
           "fecha": "2026-12-09"
         }
       ]
@@ -342,19 +372,19 @@
       "provincia": "Jujuy",
       "alertas": [
         {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
           "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-07"
+          "valor": "50 mm",
+          "detalle": "50 mm en el día",
+          "fecha": "2026-12-08"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
+          "valor": "43 km/h",
+          "detalle": "Ráfagas hasta 43 km/h",
           "fecha": "2026-12-08"
         }
       ]
@@ -367,16 +397,24 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
+          "valor": "40 km/h",
+          "detalle": "Ráfagas hasta 40 km/h",
           "fecha": "2026-12-07"
+        },
+        {
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
+          "severidad": "MEDIA",
+          "valor": "20 mm",
+          "detalle": "20 mm en el día",
+          "fecha": "2026-12-08"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
+          "valor": "45 km/h",
+          "detalle": "Ráfagas hasta 45 km/h",
           "fecha": "2026-12-08"
         }
       ]
@@ -386,27 +424,19 @@
       "provincia": "Jujuy",
       "alertas": [
         {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "MEDIA",
-          "valor": "36°C",
-          "detalle": "Máxima 36°C",
-          "fecha": "2026-12-07"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "43 km/h",
-          "detalle": "Ráfagas hasta 43 km/h",
-          "fecha": "2026-12-07"
-        },
-        {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
           "valor": "44 km/h",
           "detalle": "Ráfagas hasta 44 km/h",
+          "fecha": "2026-12-07"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "47 km/h",
+          "detalle": "Ráfagas hasta 47 km/h",
           "fecha": "2026-12-08"
         }
       ]
@@ -419,25 +449,39 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "47 km/h",
-          "detalle": "Ráfagas hasta 47 km/h",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
           "fecha": "2026-12-07"
         },
         {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
           "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
+          "valor": "40 mm",
+          "detalle": "40 mm en el día",
           "fecha": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "zona": "Santa Clara",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
+          "severidad": "MEDIA",
+          "valor": "21 mm",
+          "detalle": "21 mm en el día",
+          "fecha": "2026-12-07"
         },
         {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
           "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-09"
+          "valor": "40 mm",
+          "detalle": "40 mm en el día",
+          "fecha": "2026-12-08"
         }
       ]
     }
