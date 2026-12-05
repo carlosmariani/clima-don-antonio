@@ -1,7 +1,7 @@
 {
   "fecha_str": "4 de diciembre de 2026",
   "fecha_iso": "2026-12-04",
-  "dias_atraso": 0,
+  "dias_atraso": 1,
   "n_cotizaciones": 23,
   "texto_resumen": "Hoy se relevaron <b>23 cotizaciones</b> en el MCBA para tus productos. 9 cotizaciones bajaron, 3 subieron y 2 se mantuvieron estables respecto al día hábil anterior.",
   "productos_top": [
@@ -136,131 +136,131 @@
     {
       "zona": "Orán",
       "provincia": "Salta",
-      "tmax": 26.2,
-      "tmin": 19.9,
-      "lluvia_mm": 2.0,
-      "prob_lluvia": 89,
-      "tmax_pasado": 30.3,
-      "tmin_pasado": 20.8,
-      "lluvia_pasado": 0.2,
-      "prob_lluvia_pasado": 69,
+      "tmax": 30.4,
+      "tmin": 20.8,
+      "lluvia_mm": 0.1,
+      "prob_lluvia": 57,
+      "tmax_pasado": 33.3,
+      "tmin_pasado": 21.3,
+      "lluvia_pasado": 0,
+      "prob_lluvia_pasado": 37,
       "alerta": null
     },
     {
       "zona": "Pichanal",
       "provincia": "Salta",
-      "tmax": 25.9,
-      "tmin": 19.9,
-      "lluvia_mm": 1.3,
-      "prob_lluvia": 89,
-      "tmax_pasado": 31.0,
-      "tmin_pasado": 20.8,
-      "lluvia_pasado": 1.0,
-      "prob_lluvia_pasado": 69,
+      "tmax": 31.2,
+      "tmin": 20.6,
+      "lluvia_mm": 0.8,
+      "prob_lluvia": 57,
+      "tmax_pasado": 33.9,
+      "tmin_pasado": 21.9,
+      "lluvia_pasado": 0.1,
+      "prob_lluvia_pasado": 37,
       "alerta": null
     },
     {
       "zona": "Colonia Santa Rosa",
       "provincia": "Salta",
-      "tmax": 24.4,
-      "tmin": 18.2,
-      "lluvia_mm": 4.4,
-      "prob_lluvia": 90,
-      "tmax_pasado": 29.8,
-      "tmin_pasado": 19.3,
-      "lluvia_pasado": 1.5,
-      "prob_lluvia_pasado": 55,
+      "tmax": 29.7,
+      "tmin": 19.9,
+      "lluvia_mm": 4.1,
+      "prob_lluvia": 51,
+      "tmax_pasado": 31.6,
+      "tmin_pasado": 19.4,
+      "lluvia_pasado": 0,
+      "prob_lluvia_pasado": 30,
       "alerta": null
     },
     {
       "zona": "General Pizarro",
       "provincia": "Salta",
-      "tmax": 21.4,
-      "tmin": 15.7,
-      "lluvia_mm": 1.3,
-      "prob_lluvia": 41,
-      "tmax_pasado": 28.8,
-      "tmin_pasado": 16.7,
-      "lluvia_pasado": 0,
-      "prob_lluvia_pasado": 14,
+      "tmax": 28.9,
+      "tmin": 16.6,
+      "lluvia_mm": 0.1,
+      "prob_lluvia": 4,
+      "tmax_pasado": 30.3,
+      "tmin_pasado": 18.6,
+      "lluvia_pasado": 0.7,
+      "prob_lluvia_pasado": 45,
       "alerta": null
     },
     {
       "zona": "Apolinario Saravia",
       "provincia": "Salta",
-      "tmax": 26.8,
-      "tmin": 19.7,
-      "lluvia_mm": 0.6,
-      "prob_lluvia": 37,
-      "tmax_pasado": 32.4,
-      "tmin_pasado": 19.8,
+      "tmax": 32.4,
+      "tmin": 20.4,
+      "lluvia_mm": 0,
+      "prob_lluvia": 2,
+      "tmax_pasado": 34.8,
+      "tmin_pasado": 21.6,
       "lluvia_pasado": 0,
-      "prob_lluvia_pasado": 4,
-      "alerta": "💨 Viento fuerte (41 km/h)"
+      "prob_lluvia_pasado": 47,
+      "alerta": null
     },
     {
       "zona": "Yuto",
       "provincia": "Jujuy",
-      "tmax": 26.4,
-      "tmin": 18.7,
-      "lluvia_mm": 1.7,
-      "prob_lluvia": 82,
-      "tmax_pasado": 31.3,
-      "tmin_pasado": 17.9,
-      "lluvia_pasado": 0.2,
-      "prob_lluvia_pasado": 93,
+      "tmax": 31.3,
+      "tmin": 18.4,
+      "lluvia_mm": 0.4,
+      "prob_lluvia": 88,
+      "tmax_pasado": 33.5,
+      "tmin_pasado": 22.2,
+      "lluvia_pasado": 0,
+      "prob_lluvia_pasado": 27,
       "alerta": null
     },
     {
       "zona": "Fraile Pintado",
       "provincia": "Jujuy",
-      "tmax": 24.4,
-      "tmin": 18.1,
-      "lluvia_mm": 0.9,
-      "prob_lluvia": 41,
-      "tmax_pasado": 30.9,
-      "tmin_pasado": 18.9,
-      "lluvia_pasado": 0.1,
-      "prob_lluvia_pasado": 11,
+      "tmax": 31.4,
+      "tmin": 19.5,
+      "lluvia_mm": 0.3,
+      "prob_lluvia": 14,
+      "tmax_pasado": 33.4,
+      "tmin_pasado": 21.2,
+      "lluvia_pasado": 0,
+      "prob_lluvia_pasado": 35,
       "alerta": null
     },
     {
       "zona": "Chalicán",
       "provincia": "Jujuy",
-      "tmax": 25.4,
-      "tmin": 19.5,
+      "tmax": 32.2,
+      "tmin": 19.9,
       "lluvia_mm": 0,
-      "prob_lluvia": 41,
-      "tmax_pasado": 31.8,
-      "tmin_pasado": 19.5,
+      "prob_lluvia": 14,
+      "tmax_pasado": 34.0,
+      "tmin_pasado": 21.1,
       "lluvia_pasado": 0,
-      "prob_lluvia_pasado": 11,
+      "prob_lluvia_pasado": 35,
       "alerta": null
     },
     {
       "zona": "Aguas Calientes",
       "provincia": "Jujuy",
-      "tmax": 19.9,
-      "tmin": 13.5,
-      "lluvia_mm": 0.1,
-      "prob_lluvia": 33,
-      "tmax_pasado": 27.0,
-      "tmin_pasado": 13.7,
-      "lluvia_pasado": 0,
-      "prob_lluvia_pasado": 6,
+      "tmax": 27.0,
+      "tmin": 13.7,
+      "lluvia_mm": 0,
+      "prob_lluvia": 4,
+      "tmax_pasado": 27.1,
+      "tmin_pasado": 17.3,
+      "lluvia_pasado": 0.4,
+      "prob_lluvia_pasado": 20,
       "alerta": null
     },
     {
       "zona": "Santa Clara",
       "provincia": "Jujuy",
-      "tmax": 21.8,
-      "tmin": 15.4,
-      "lluvia_mm": 5.8,
-      "prob_lluvia": 84,
-      "tmax_pasado": 27.6,
-      "tmin_pasado": 16.7,
-      "lluvia_pasado": 0.3,
-      "prob_lluvia_pasado": 96,
+      "tmax": 27.6,
+      "tmin": 17.1,
+      "lluvia_mm": 3.5,
+      "prob_lluvia": 94,
+      "tmax_pasado": 29.3,
+      "tmin_pasado": 19.9,
+      "lluvia_pasado": 1.2,
+      "prob_lluvia_pasado": 78,
       "alerta": null
     }
   ],
@@ -273,8 +273,8 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "40 km/h",
-          "detalle": "Ráfagas hasta 40 km/h",
+          "valor": "62 km/h",
+          "detalle": "Ráfagas hasta 62 km/h",
           "fecha": "2026-12-09"
         }
       ]
@@ -287,8 +287,16 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "50 km/h",
-          "detalle": "Ráfagas hasta 50 km/h",
+          "valor": "49 km/h",
+          "detalle": "Ráfagas hasta 49 km/h",
+          "fecha": "2026-12-08"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "64 km/h",
+          "detalle": "Ráfagas hasta 64 km/h",
           "fecha": "2026-12-09"
         }
       ]
@@ -301,16 +309,16 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
+          "valor": "43 km/h",
+          "detalle": "Ráfagas hasta 43 km/h",
           "fecha": "2026-12-08"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "50 km/h",
-          "detalle": "Ráfagas hasta 50 km/h",
+          "valor": "55 km/h",
+          "detalle": "Ráfagas hasta 55 km/h",
           "fecha": "2026-12-09"
         }
       ]
@@ -323,24 +331,82 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "41 km/h",
-          "detalle": "Ráfagas hasta 41 km/h",
-          "fecha": "2026-12-05"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "55 km/h",
-          "detalle": "Ráfagas hasta 55 km/h",
+          "valor": "48 km/h",
+          "detalle": "Ráfagas hasta 48 km/h",
           "fecha": "2026-12-08"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "58 km/h",
-          "detalle": "Ráfagas hasta 58 km/h",
+          "valor": "54 km/h",
+          "detalle": "Ráfagas hasta 54 km/h",
+          "fecha": "2026-12-09"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "45 km/h",
+          "detalle": "Ráfagas hasta 45 km/h",
+          "fecha": "2026-12-11"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
+          "fecha": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "zona": "Yuto",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "41 km/h",
+          "detalle": "Ráfagas hasta 41 km/h",
+          "fecha": "2026-12-11"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "42 km/h",
+          "detalle": "Ráfagas hasta 42 km/h",
+          "fecha": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "zona": "Fraile Pintado",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
+          "fecha": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "zona": "Chalicán",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "41 km/h",
+          "detalle": "Ráfagas hasta 41 km/h",
           "fecha": "2026-12-09"
         }
       ]
@@ -353,25 +419,9 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "41 km/h",
-          "detalle": "Ráfagas hasta 41 km/h",
-          "fecha": "2026-12-07"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "43 km/h",
-          "detalle": "Ráfagas hasta 43 km/h",
+          "valor": "51 km/h",
+          "detalle": "Ráfagas hasta 51 km/h",
           "fecha": "2026-12-09"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
-          "fecha": "2026-12-10"
         }
       ]
     }
