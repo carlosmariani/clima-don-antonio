@@ -1,7 +1,7 @@
 {
   "fecha_str": "15 de diciembre de 2026",
   "fecha_iso": "2026-12-15",
-  "dias_atraso": 0,
+  "dias_atraso": 1,
   "n_cotizaciones": 25,
   "texto_resumen": "Hoy se relevaron <b>25 cotizaciones</b> en el MCBA para tus productos. 7 cotizaciones bajaron, 0 subieron y 7 se mantuvieron estables respecto al día hábil anterior.",
   "productos_top": [
@@ -136,449 +136,347 @@
     {
       "zona": "Orán",
       "provincia": "Salta",
-      "tmax": 29.0,
-      "tmin": 18.7,
-      "lluvia_mm": 0.4,
-      "prob_lluvia": 14,
-      "tmax_pasado": 31.9,
-      "tmin_pasado": 21.8,
-      "lluvia_pasado": 0.2,
-      "prob_lluvia_pasado": 31,
+      "tmax": 32.1,
+      "tmin": 21.4,
+      "lluvia_mm": 0,
+      "prob_lluvia": 12,
+      "tmax_pasado": 33.3,
+      "tmin_pasado": 24.1,
+      "lluvia_pasado": 1.8,
+      "prob_lluvia_pasado": 51,
       "alerta": null
     },
     {
       "zona": "Pichanal",
       "provincia": "Salta",
-      "tmax": 29.5,
-      "tmin": 19.8,
-      "lluvia_mm": 0.7,
-      "prob_lluvia": 14,
-      "tmax_pasado": 32.8,
-      "tmin_pasado": 22.5,
-      "lluvia_pasado": 0.3,
-      "prob_lluvia_pasado": 31,
+      "tmax": 32.6,
+      "tmin": 22.1,
+      "lluvia_mm": 0,
+      "prob_lluvia": 12,
+      "tmax_pasado": 34.0,
+      "tmin_pasado": 24.0,
+      "lluvia_pasado": 4.4,
+      "prob_lluvia_pasado": 51,
       "alerta": null
     },
     {
       "zona": "Colonia Santa Rosa",
       "provincia": "Salta",
-      "tmax": 27.9,
-      "tmin": 17.5,
-      "lluvia_mm": 1.4,
-      "prob_lluvia": 4,
-      "tmax_pasado": 30.0,
-      "tmin_pasado": 21.5,
-      "lluvia_pasado": 1.7,
-      "prob_lluvia_pasado": 20,
+      "tmax": 30.4,
+      "tmin": 21.2,
+      "lluvia_mm": 1.1,
+      "prob_lluvia": 16,
+      "tmax_pasado": 31.0,
+      "tmin_pasado": 22.9,
+      "lluvia_pasado": 6.6,
+      "prob_lluvia_pasado": 61,
       "alerta": null
     },
     {
       "zona": "General Pizarro",
       "provincia": "Salta",
-      "tmax": 26.6,
-      "tmin": 16.7,
-      "lluvia_mm": 0.1,
-      "prob_lluvia": 0,
-      "tmax_pasado": 27.9,
-      "tmin_pasado": 19.7,
-      "lluvia_pasado": 0.6,
-      "prob_lluvia_pasado": 8,
-      "alerta": "💨 Viento fuerte (42 km/h)"
+      "tmax": 28.5,
+      "tmin": 19.6,
+      "lluvia_mm": 0.3,
+      "prob_lluvia": 5,
+      "tmax_pasado": 29.9,
+      "tmin_pasado": 21.8,
+      "lluvia_pasado": 1.8,
+      "prob_lluvia_pasado": 55,
+      "alerta": "💨 Viento fuerte (49 km/h)"
     },
     {
       "zona": "Apolinario Saravia",
       "provincia": "Salta",
-      "tmax": 33.3,
-      "tmin": 20.4,
+      "tmax": 32.7,
+      "tmin": 22.6,
       "lluvia_mm": 0,
-      "prob_lluvia": 2,
-      "tmax_pasado": 33.6,
-      "tmin_pasado": 22.5,
-      "lluvia_pasado": 0,
-      "prob_lluvia_pasado": 1,
-      "alerta": "💨 Viento fuerte (43 km/h)"
+      "prob_lluvia": 0,
+      "tmax_pasado": 35.5,
+      "tmin_pasado": 24.1,
+      "lluvia_pasado": 0.1,
+      "prob_lluvia_pasado": 62,
+      "alerta": "💨 Viento fuerte (48 km/h)"
     },
     {
       "zona": "Yuto",
       "provincia": "Jujuy",
-      "tmax": 30.4,
-      "tmin": 19.5,
+      "tmax": 33.1,
+      "tmin": 21.6,
       "lluvia_mm": 0,
-      "prob_lluvia": 20,
-      "tmax_pasado": 33.5,
-      "tmin_pasado": 22.4,
-      "lluvia_pasado": 0.4,
-      "prob_lluvia_pasado": 11,
-      "alerta": "💨 Viento fuerte (41 km/h)"
+      "prob_lluvia": 8,
+      "tmax_pasado": 35.9,
+      "tmin_pasado": 24.2,
+      "lluvia_pasado": 4.8,
+      "prob_lluvia_pasado": 66,
+      "alerta": "💨 Viento fuerte (43 km/h)"
     },
     {
       "zona": "Fraile Pintado",
       "provincia": "Jujuy",
-      "tmax": 30.4,
-      "tmin": 18.2,
+      "tmax": 32.5,
+      "tmin": 21.7,
       "lluvia_mm": 0,
-      "prob_lluvia": 8,
-      "tmax_pasado": 31.8,
-      "tmin_pasado": 22.7,
-      "lluvia_pasado": 0,
-      "prob_lluvia_pasado": 6,
-      "alerta": "💨 Viento fuerte (42 km/h)"
+      "prob_lluvia": 6,
+      "tmax_pasado": 33.7,
+      "tmin_pasado": 23.8,
+      "lluvia_pasado": 1.1,
+      "prob_lluvia_pasado": 59,
+      "alerta": "💨 Viento fuerte (40 km/h)"
     },
     {
       "zona": "Chalicán",
       "provincia": "Jujuy",
-      "tmax": 30.6,
-      "tmin": 18.1,
+      "tmax": 32.6,
+      "tmin": 22.5,
       "lluvia_mm": 0,
-      "prob_lluvia": 8,
-      "tmax_pasado": 31.7,
-      "tmin_pasado": 22.7,
-      "lluvia_pasado": 0,
-      "prob_lluvia_pasado": 6,
-      "alerta": "💨 Viento fuerte (40 km/h)"
+      "prob_lluvia": 6,
+      "tmax_pasado": 34.2,
+      "tmin_pasado": 23.9,
+      "lluvia_pasado": 1.4,
+      "prob_lluvia_pasado": 59,
+      "alerta": null
     },
     {
       "zona": "Aguas Calientes",
       "provincia": "Jujuy",
-      "tmax": 23.5,
-      "tmin": 14.5,
-      "lluvia_mm": 0.2,
-      "prob_lluvia": 6,
-      "tmax_pasado": 24.4,
-      "tmin_pasado": 17.0,
-      "lluvia_pasado": 1.2,
-      "prob_lluvia_pasado": 18,
-      "alerta": "💨 Viento fuerte (47 km/h)"
+      "tmax": 25.3,
+      "tmin": 15.3,
+      "lluvia_mm": 0.5,
+      "prob_lluvia": 51,
+      "tmax_pasado": 29.3,
+      "tmin_pasado": 18.8,
+      "lluvia_pasado": 12.0,
+      "prob_lluvia_pasado": 84,
+      "alerta": "💨 Viento fuerte (44 km/h)"
     },
     {
       "zona": "Santa Clara",
       "provincia": "Jujuy",
-      "tmax": 26.7,
-      "tmin": 16.8,
-      "lluvia_mm": 2.1,
-      "prob_lluvia": 31,
-      "tmax_pasado": 27.6,
-      "tmin_pasado": 19.1,
-      "lluvia_pasado": 1.3,
-      "prob_lluvia_pasado": 33,
+      "tmax": 28.9,
+      "tmin": 18.1,
+      "lluvia_mm": 0.3,
+      "prob_lluvia": 13,
+      "tmax_pasado": 28.5,
+      "tmin_pasado": 21.0,
+      "lluvia_pasado": 2.0,
+      "prob_lluvia_pasado": 88,
       "alerta": null
     }
   ],
   "alertas_7d": [
     {
-      "zona": "Orán",
-      "provincia": "Salta",
-      "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "63 km/h",
-          "detalle": "Ráfagas hasta 63 km/h",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "47 km/h",
-          "detalle": "Ráfagas hasta 47 km/h",
-          "fecha": "2026-12-20"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "43 km/h",
-          "detalle": "Ráfagas hasta 43 km/h",
-          "fecha": "2026-12-21"
-        }
-      ]
-    },
-    {
       "zona": "Pichanal",
       "provincia": "Salta",
       "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "67 km/h",
-          "detalle": "Ráfagas hasta 67 km/h",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "53 km/h",
-          "detalle": "Ráfagas hasta 53 km/h",
-          "fecha": "2026-12-20"
-        }
-      ]
-    },
-    {
-      "zona": "Colonia Santa Rosa",
-      "provincia": "Salta",
-      "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "61 km/h",
-          "detalle": "Ráfagas hasta 61 km/h",
-          "fecha": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "zona": "General Pizarro",
-      "provincia": "Salta",
-      "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-16"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "45 km/h",
-          "detalle": "Ráfagas hasta 45 km/h",
-          "fecha": "2026-12-17"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "45 km/h",
-          "detalle": "Ráfagas hasta 45 km/h",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "47 km/h",
-          "detalle": "Ráfagas hasta 47 km/h",
-          "fecha": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "zona": "Apolinario Saravia",
-      "provincia": "Salta",
-      "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "43 km/h",
-          "detalle": "Ráfagas hasta 43 km/h",
-          "fecha": "2026-12-16"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "46 km/h",
-          "detalle": "Ráfagas hasta 46 km/h",
-          "fecha": "2026-12-17"
-        },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "MEDIA",
           "valor": "37°C",
           "detalle": "Máxima 37°C",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "63 km/h",
-          "detalle": "Ráfagas hasta 63 km/h",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "66 km/h",
-          "detalle": "Ráfagas hasta 66 km/h",
-          "fecha": "2026-12-20"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "MEDIA",
-          "valor": "36°C",
-          "detalle": "Máxima 36°C",
-          "fecha": "2026-12-22"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "50 km/h",
-          "detalle": "Ráfagas hasta 50 km/h",
           "fecha": "2026-12-22"
         }
       ]
     },
     {
-      "zona": "Yuto",
-      "provincia": "Jujuy",
+      "zona": "Colonia Santa Rosa",
+      "provincia": "Salta",
       "alertas": [
+        {
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
+          "severidad": "MEDIA",
+          "valor": "28 mm",
+          "detalle": "28 mm en el día",
+          "fecha": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "zona": "General Pizarro",
+      "provincia": "Salta",
+      "alertas": [
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "49 km/h",
+          "detalle": "Ráfagas hasta 49 km/h",
+          "fecha": "2026-12-17"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "56 km/h",
+          "detalle": "Ráfagas hasta 56 km/h",
+          "fecha": "2026-12-18"
+        },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
           "valor": "41 km/h",
           "detalle": "Ráfagas hasta 41 km/h",
-          "fecha": "2026-12-16"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "40 km/h",
-          "detalle": "Ráfagas hasta 40 km/h",
-          "fecha": "2026-12-17"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "MEDIA",
-          "valor": "37°C",
-          "detalle": "Máxima 37°C",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "43 km/h",
-          "detalle": "Ráfagas hasta 43 km/h",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "zona": "Fraile Pintado",
-      "provincia": "Jujuy",
-      "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-16"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "68 km/h",
-          "detalle": "Ráfagas hasta 68 km/h",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "46 km/h",
-          "detalle": "Ráfagas hasta 46 km/h",
-          "fecha": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "zona": "Chalicán",
-      "provincia": "Jujuy",
-      "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "40 km/h",
-          "detalle": "Ráfagas hasta 40 km/h",
-          "fecha": "2026-12-16"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "ALTA",
-          "valor": "71 km/h",
-          "detalle": "Ráfagas hasta 71 km/h",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "45 km/h",
-          "detalle": "Ráfagas hasta 45 km/h",
-          "fecha": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "zona": "Aguas Calientes",
-      "provincia": "Jujuy",
-      "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "47 km/h",
-          "detalle": "Ráfagas hasta 47 km/h",
-          "fecha": "2026-12-16"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-17"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
-          "fecha": "2026-12-18"
-        },
-        {
-          "tipo": "Lluvia intensa",
-          "icono": "🌧️",
-          "severidad": "MEDIA",
-          "valor": "27 mm",
-          "detalle": "27 mm en el día",
           "fecha": "2026-12-19"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "45 km/h",
-          "detalle": "Ráfagas hasta 45 km/h",
+          "valor": "41 km/h",
+          "detalle": "Ráfagas hasta 41 km/h",
+          "fecha": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "zona": "Apolinario Saravia",
+      "provincia": "Salta",
+      "alertas": [
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "48 km/h",
+          "detalle": "Ráfagas hasta 48 km/h",
+          "fecha": "2026-12-17"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "47 km/h",
+          "detalle": "Ráfagas hasta 47 km/h",
+          "fecha": "2026-12-18"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "41 km/h",
+          "detalle": "Ráfagas hasta 41 km/h",
+          "fecha": "2026-12-19"
+        },
+        {
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
+          "severidad": "MEDIA",
+          "valor": "24 mm",
+          "detalle": "24 mm en el día",
+          "fecha": "2026-12-20"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "37°C",
+          "detalle": "Máxima 37°C",
+          "fecha": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "zona": "Yuto",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "43 km/h",
+          "detalle": "Ráfagas hasta 43 km/h",
+          "fecha": "2026-12-17"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "37°C",
+          "detalle": "Máxima 37°C",
+          "fecha": "2026-12-22"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "37°C",
+          "detalle": "Máxima 37°C",
+          "fecha": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "zona": "Fraile Pintado",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "40 km/h",
+          "detalle": "Ráfagas hasta 40 km/h",
+          "fecha": "2026-12-17"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "37°C",
+          "detalle": "Máxima 37°C",
+          "fecha": "2026-12-23"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "41 km/h",
+          "detalle": "Ráfagas hasta 41 km/h",
+          "fecha": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "zona": "Chalicán",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "37°C",
+          "detalle": "Máxima 37°C",
+          "fecha": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "zona": "Aguas Calientes",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
+          "fecha": "2026-12-17"
+        },
+        {
+          "tipo": "Lluvia intensa",
+          "icono": "🌧️",
+          "severidad": "MEDIA",
+          "valor": "21 mm",
+          "detalle": "21 mm en el día",
+          "fecha": "2026-12-19"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "40 km/h",
+          "detalle": "Ráfagas hasta 40 km/h",
           "fecha": "2026-12-21"
         }
       ]
@@ -593,7 +491,15 @@
           "severidad": "MEDIA",
           "valor": "41 km/h",
           "detalle": "Ráfagas hasta 41 km/h",
-          "fecha": "2026-12-21"
+          "fecha": "2026-12-20"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "41 km/h",
+          "detalle": "Ráfagas hasta 41 km/h",
+          "fecha": "2026-12-22"
         }
       ]
     }
