@@ -1,9 +1,9 @@
 {
-  "fecha_str": "17 de diciembre de 2026",
-  "fecha_iso": "2026-12-17",
-  "dias_atraso": 1,
+  "fecha_str": "18 de diciembre de 2026",
+  "fecha_iso": "2026-12-18",
+  "dias_atraso": 0,
   "n_cotizaciones": 26,
-  "texto_resumen": "Hoy se relevaron <b>26 cotizaciones</b> en el MCBA para tus productos. 7 cotizaciones bajaron, 0 subieron y 7 se mantuvieron estables respecto al día hábil anterior.",
+  "texto_resumen": "Hoy se relevaron <b>26 cotizaciones</b> en el MCBA para tus productos. 6 cotizaciones bajaron, 2 subieron y 6 se mantuvieron estables respecto al día hábil anterior.",
   "productos_top": [
     {
       "especie": "TOMATE",
@@ -12,7 +12,7 @@
       "envase": "cajón",
       "kg_bulto": 5.0,
       "precio": 8500.0,
-      "variacion": -36.36363636363637
+      "variacion": -30.0
     },
     {
       "especie": "TOMATE",
@@ -20,8 +20,8 @@
       "procedencia": "BS. AS. *",
       "envase": "cajón",
       "kg_bulto": 18.0,
-      "precio": 26000.0,
-      "variacion": -7.6923076923076925
+      "precio": 27666.666666666668,
+      "variacion": -13.793103448275861
     },
     {
       "especie": "TOMATE",
@@ -29,8 +29,8 @@
       "procedencia": "BS. AS. *",
       "envase": "cajón",
       "kg_bulto": 18.0,
-      "precio": 19250.0,
-      "variacion": -57.692307692307686
+      "precio": 20750.0,
+      "variacion": -59.25925925925925
     },
     {
       "especie": "PIMIENTO",
@@ -39,7 +39,7 @@
       "envase": "cajón",
       "kg_bulto": 10.0,
       "precio": 25400.0,
-      "variacion": -48.837209302325576
+      "variacion": -47.61904761904761
     },
     {
       "especie": "PIMIENTO",
@@ -65,7 +65,7 @@
       "procedencia": "BS. AS. *",
       "envase": "cajón",
       "kg_bulto": 10.0,
-      "precio": 15500.0,
+      "precio": 15250.0,
       "variacion": -17.647058823529413
     },
     {
@@ -74,8 +74,8 @@
       "procedencia": "BS. AS. *",
       "envase": "cajón",
       "kg_bulto": 12.0,
-      "precio": 9000.0,
-      "variacion": -5.263157894736842
+      "precio": 10000.0,
+      "variacion": 11.11111111111111
     },
     {
       "especie": "ZAPALLITO",
@@ -83,8 +83,8 @@
       "procedencia": "BS. AS. *",
       "envase": "cajón",
       "kg_bulto": 12.0,
-      "precio": 7000.0,
-      "variacion": 0.0
+      "precio": 8000.0,
+      "variacion": 14.285714285714285
     },
     {
       "especie": "ZAPALLO",
@@ -110,8 +110,8 @@
       "procedencia": "BS. AS. *",
       "envase": "TT",
       "kg_bulto": 10.0,
-      "precio": 25000.0,
-      "variacion": 0.0
+      "precio": 24000.0,
+      "variacion": -4.0
     },
     {
       "especie": "CHAUCHA",
@@ -136,131 +136,131 @@
     {
       "zona": "Orán",
       "provincia": "Salta",
-      "tmax": 31.7,
-      "tmin": 22.1,
-      "lluvia_mm": 10.6,
+      "tmax": 32.4,
+      "tmin": 23.3,
+      "lluvia_mm": 4.6,
       "prob_lluvia": 66,
-      "tmax_pasado": 32.8,
-      "tmin_pasado": 24.4,
-      "lluvia_pasado": 1.0,
-      "prob_lluvia_pasado": 59,
-      "alerta": "💨 Viento fuerte (49 km/h)"
+      "tmax_pasado": 33.6,
+      "tmin_pasado": 24.7,
+      "lluvia_pasado": 1.6,
+      "prob_lluvia_pasado": 44,
+      "alerta": null
     },
     {
       "zona": "Pichanal",
       "provincia": "Salta",
       "tmax": 33.2,
-      "tmin": 22.2,
-      "lluvia_mm": 10.5,
+      "tmin": 23.6,
+      "lluvia_mm": 6.0,
       "prob_lluvia": 66,
-      "tmax_pasado": 33.4,
-      "tmin_pasado": 25.0,
-      "lluvia_pasado": 1.4,
-      "prob_lluvia_pasado": 59,
-      "alerta": "💨 Viento fuerte (52 km/h)"
+      "tmax_pasado": 35.0,
+      "tmin_pasado": 25.4,
+      "lluvia_pasado": 0.7,
+      "prob_lluvia_pasado": 44,
+      "alerta": null
     },
     {
       "zona": "Colonia Santa Rosa",
       "provincia": "Salta",
       "tmax": 30.2,
-      "tmin": 21.0,
-      "lluvia_mm": 14.9,
-      "prob_lluvia": 62,
-      "tmax_pasado": 31.8,
-      "tmin_pasado": 23.1,
-      "lluvia_pasado": 5.1,
-      "prob_lluvia_pasado": 61,
-      "alerta": "💨 Viento fuerte (46 km/h)"
+      "tmin": 22.4,
+      "lluvia_mm": 6.6,
+      "prob_lluvia": 82,
+      "tmax_pasado": 31.6,
+      "tmin_pasado": 23.5,
+      "lluvia_pasado": 1.7,
+      "prob_lluvia_pasado": 55,
+      "alerta": null
     },
     {
       "zona": "General Pizarro",
       "provincia": "Salta",
-      "tmax": 27.2,
-      "tmin": 19.2,
-      "lluvia_mm": 13.8,
-      "prob_lluvia": 59,
-      "tmax_pasado": 30.1,
+      "tmax": 27.6,
+      "tmin": 19.5,
+      "lluvia_mm": 5.2,
+      "prob_lluvia": 82,
+      "tmax_pasado": 30.4,
       "tmin_pasado": 20.9,
-      "lluvia_pasado": 2.2,
-      "prob_lluvia_pasado": 42,
-      "alerta": "💨 Viento fuerte (41 km/h)"
+      "lluvia_pasado": 2.1,
+      "prob_lluvia_pasado": 57,
+      "alerta": "💨 Viento fuerte (42 km/h)"
     },
     {
       "zona": "Apolinario Saravia",
       "provincia": "Salta",
-      "tmax": 32.0,
-      "tmin": 22.2,
-      "lluvia_mm": 8.1,
-      "prob_lluvia": 67,
-      "tmax_pasado": 35.4,
-      "tmin_pasado": 24.9,
-      "lluvia_pasado": 2.2,
-      "prob_lluvia_pasado": 31,
-      "alerta": "💨 Viento fuerte (48 km/h)"
+      "tmax": 30.4,
+      "tmin": 21.8,
+      "lluvia_mm": 13.2,
+      "prob_lluvia": 92,
+      "tmax_pasado": 33.6,
+      "tmin_pasado": 23.9,
+      "lluvia_pasado": 0.3,
+      "prob_lluvia_pasado": 34,
+      "alerta": "💨 Viento fuerte (44 km/h)"
     },
     {
       "zona": "Yuto",
       "provincia": "Jujuy",
-      "tmax": 32.9,
-      "tmin": 22.5,
-      "lluvia_mm": 27.6,
-      "prob_lluvia": 80,
-      "tmax_pasado": 34.4,
-      "tmin_pasado": 25.0,
-      "lluvia_pasado": 1.6,
-      "prob_lluvia_pasado": 63,
-      "alerta": "🌧️ Lluvia intensa (28 mm)"
+      "tmax": 34.5,
+      "tmin": 24.1,
+      "lluvia_mm": 8.3,
+      "prob_lluvia": 88,
+      "tmax_pasado": 35.2,
+      "tmin_pasado": 25.3,
+      "lluvia_pasado": 2.3,
+      "prob_lluvia_pasado": 36,
+      "alerta": "💨 Viento fuerte (44 km/h)"
     },
     {
       "zona": "Fraile Pintado",
       "provincia": "Jujuy",
-      "tmax": 33.2,
-      "tmin": 22.6,
-      "lluvia_mm": 5.8,
-      "prob_lluvia": 58,
-      "tmax_pasado": 34.7,
-      "tmin_pasado": 24.6,
-      "lluvia_pasado": 1.2,
-      "prob_lluvia_pasado": 30,
-      "alerta": null
+      "tmax": 33.1,
+      "tmin": 23.7,
+      "lluvia_mm": 1.7,
+      "prob_lluvia": 80,
+      "tmax_pasado": 36.2,
+      "tmin_pasado": 24.7,
+      "lluvia_pasado": 0.1,
+      "prob_lluvia_pasado": 33,
+      "alerta": "🌡️ Calor extremo (36°C) · 💨 Viento fuerte (46 km/h)"
     },
     {
       "zona": "Chalicán",
       "provincia": "Jujuy",
-      "tmax": 33.6,
-      "tmin": 22.3,
-      "lluvia_mm": 5.9,
-      "prob_lluvia": 58,
-      "tmax_pasado": 34.3,
-      "tmin_pasado": 24.6,
-      "lluvia_pasado": 0.1,
-      "prob_lluvia_pasado": 30,
-      "alerta": null
+      "tmax": 32.8,
+      "tmin": 23.9,
+      "lluvia_mm": 2.2,
+      "prob_lluvia": 80,
+      "tmax_pasado": 36.4,
+      "tmin_pasado": 24.4,
+      "lluvia_pasado": 0,
+      "prob_lluvia_pasado": 33,
+      "alerta": "🌡️ Calor extremo (36°C) · 💨 Viento fuerte (42 km/h)"
     },
     {
       "zona": "Aguas Calientes",
       "provincia": "Jujuy",
-      "tmax": 28.6,
-      "tmin": 17.2,
-      "lluvia_mm": 13.5,
-      "prob_lluvia": 64,
-      "tmax_pasado": 27.2,
+      "tmax": 27.7,
+      "tmin": 18.6,
+      "lluvia_mm": 11.5,
+      "prob_lluvia": 90,
+      "tmax_pasado": 28.3,
       "tmin_pasado": 19.3,
-      "lluvia_pasado": 1.0,
-      "prob_lluvia_pasado": 82,
-      "alerta": null
+      "lluvia_pasado": 1.1,
+      "prob_lluvia_pasado": 65,
+      "alerta": "💨 Viento fuerte (44 km/h)"
     },
     {
       "zona": "Santa Clara",
       "provincia": "Jujuy",
-      "tmax": 29.2,
-      "tmin": 20.3,
-      "lluvia_mm": 13.2,
-      "prob_lluvia": 96,
-      "tmax_pasado": 28.3,
-      "tmin_pasado": 21.5,
-      "lluvia_pasado": 5.0,
-      "prob_lluvia_pasado": 98,
+      "tmax": 29.1,
+      "tmin": 21.4,
+      "lluvia_mm": 3.2,
+      "prob_lluvia": 100,
+      "tmax_pasado": 29.9,
+      "tmin_pasado": 21.2,
+      "lluvia_pasado": 3.3,
+      "prob_lluvia_pasado": 97,
       "alerta": null
     }
   ],
@@ -270,28 +270,12 @@
       "provincia": "Salta",
       "alertas": [
         {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "49 km/h",
-          "detalle": "Ráfagas hasta 49 km/h",
-          "fecha": "2026-12-19"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "MEDIA",
-          "valor": "37°C",
-          "detalle": "Máxima 37°C",
-          "fecha": "2026-12-21"
-        },
-        {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "MEDIA",
           "valor": "36°C",
           "detalle": "Máxima 36°C",
-          "fecha": "2026-12-22"
+          "fecha": "2026-12-23"
         },
         {
           "tipo": "Calor extremo",
@@ -299,22 +283,14 @@
           "severidad": "MEDIA",
           "valor": "38°C",
           "detalle": "Máxima 38°C",
-          "fecha": "2026-12-23"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "ALTA",
-          "valor": "40°C",
-          "detalle": "Máxima 40°C",
           "fecha": "2026-12-24"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
-          "severidad": "ALTA",
-          "valor": "40°C",
-          "detalle": "Máxima 40°C",
+          "severidad": "MEDIA",
+          "valor": "39°C",
+          "detalle": "Máxima 39°C",
           "fecha": "2026-12-25"
         }
       ]
@@ -324,51 +300,27 @@
       "provincia": "Salta",
       "alertas": [
         {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "52 km/h",
-          "detalle": "Ráfagas hasta 52 km/h",
-          "fecha": "2026-12-19"
-        },
-        {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "MEDIA",
           "valor": "38°C",
           "detalle": "Máxima 38°C",
-          "fecha": "2026-12-21"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "MEDIA",
-          "valor": "39°C",
-          "detalle": "Máxima 39°C",
-          "fecha": "2026-12-22"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "MEDIA",
-          "valor": "40°C",
-          "detalle": "Máxima 40°C",
           "fecha": "2026-12-23"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "ALTA",
-          "valor": "42°C",
-          "detalle": "Máxima 42°C",
+          "valor": "40°C",
+          "detalle": "Máxima 40°C",
           "fecha": "2026-12-24"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "ALTA",
-          "valor": "43°C",
-          "detalle": "Máxima 43°C",
+          "valor": "40°C",
+          "detalle": "Máxima 40°C",
           "fecha": "2026-12-25"
         }
       ]
@@ -377,14 +329,6 @@
       "zona": "Colonia Santa Rosa",
       "provincia": "Salta",
       "alertas": [
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "46 km/h",
-          "detalle": "Ráfagas hasta 46 km/h",
-          "fecha": "2026-12-19"
-        },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
@@ -399,14 +343,6 @@
           "severidad": "MEDIA",
           "valor": "36°C",
           "detalle": "Máxima 36°C",
-          "fecha": "2026-12-25"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "40 km/h",
-          "detalle": "Ráfagas hasta 40 km/h",
           "fecha": "2026-12-25"
         }
       ]
@@ -419,56 +355,24 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "41 km/h",
-          "detalle": "Ráfagas hasta 41 km/h",
+          "valor": "42 km/h",
+          "detalle": "Ráfagas hasta 42 km/h",
           "fecha": "2026-12-19"
         },
         {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
-          "fecha": "2026-12-21"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "44 km/h",
-          "detalle": "Ráfagas hasta 44 km/h",
-          "fecha": "2026-12-22"
-        },
-        {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "MEDIA",
           "valor": "38°C",
           "detalle": "Máxima 38°C",
-          "fecha": "2026-12-23"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "MEDIA",
-          "valor": "39°C",
-          "detalle": "Máxima 39°C",
-          "fecha": "2026-12-24"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "43 km/h",
-          "detalle": "Ráfagas hasta 43 km/h",
           "fecha": "2026-12-24"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "MEDIA",
-          "valor": "38°C",
-          "detalle": "Máxima 38°C",
+          "valor": "37°C",
+          "detalle": "Máxima 37°C",
           "fecha": "2026-12-25"
         },
         {
@@ -489,25 +393,17 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "48 km/h",
-          "detalle": "Ráfagas hasta 48 km/h",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
           "fecha": "2026-12-19"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
-          "severidad": "ALTA",
-          "valor": "40°C",
-          "detalle": "Máxima 40°C",
-          "fecha": "2026-12-21"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "41 km/h",
-          "detalle": "Ráfagas hasta 41 km/h",
-          "fecha": "2026-12-21"
+          "valor": "38°C",
+          "detalle": "Máxima 38°C",
+          "fecha": "2026-12-22"
         },
         {
           "tipo": "Calor extremo",
@@ -515,7 +411,7 @@
           "severidad": "ALTA",
           "valor": "40°C",
           "detalle": "Máxima 40°C",
-          "fecha": "2026-12-22"
+          "fecha": "2026-12-23"
         },
         {
           "tipo": "Calor extremo",
@@ -523,22 +419,6 @@
           "severidad": "ALTA",
           "valor": "42°C",
           "detalle": "Máxima 42°C",
-          "fecha": "2026-12-23"
-        },
-        {
-          "tipo": "Viento fuerte",
-          "icono": "💨",
-          "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-23"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "ALTA",
-          "valor": "43°C",
-          "detalle": "Máxima 43°C",
           "fecha": "2026-12-24"
         },
         {
@@ -553,16 +433,16 @@
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "ALTA",
-          "valor": "42°C",
-          "detalle": "Máxima 42°C",
+          "valor": "41°C",
+          "detalle": "Máxima 41°C",
           "fecha": "2026-12-25"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "41 km/h",
-          "detalle": "Ráfagas hasta 41 km/h",
+          "valor": "52 km/h",
+          "detalle": "Ráfagas hasta 52 km/h",
           "fecha": "2026-12-25"
         }
       ]
@@ -572,20 +452,28 @@
       "provincia": "Jujuy",
       "alertas": [
         {
-          "tipo": "Lluvia intensa",
-          "icono": "🌧️",
+          "tipo": "Viento fuerte",
+          "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "28 mm",
-          "detalle": "28 mm en el día",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
           "fecha": "2026-12-19"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "42 km/h",
+          "detalle": "Ráfagas hasta 42 km/h",
+          "fecha": "2026-12-21"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "MEDIA",
-          "valor": "37°C",
-          "detalle": "Máxima 37°C",
-          "fecha": "2026-12-21"
+          "valor": "36°C",
+          "detalle": "Máxima 36°C",
+          "fecha": "2026-12-22"
         },
         {
           "tipo": "Calor extremo",
@@ -593,30 +481,30 @@
           "severidad": "MEDIA",
           "valor": "39°C",
           "detalle": "Máxima 39°C",
-          "fecha": "2026-12-22"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "ALTA",
-          "valor": "41°C",
-          "detalle": "Máxima 41°C",
           "fecha": "2026-12-23"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "ALTA",
-          "valor": "43°C",
-          "detalle": "Máxima 43°C",
+          "valor": "42°C",
+          "detalle": "Máxima 42°C",
+          "fecha": "2026-12-24"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "40 km/h",
+          "detalle": "Ráfagas hasta 40 km/h",
           "fecha": "2026-12-24"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "ALTA",
-          "valor": "43°C",
-          "detalle": "Máxima 43°C",
+          "valor": "42°C",
+          "detalle": "Máxima 42°C",
           "fecha": "2026-12-25"
         },
         {
@@ -637,16 +525,24 @@
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "MEDIA",
-          "valor": "38°C",
-          "detalle": "Máxima 38°C",
-          "fecha": "2026-12-21"
+          "valor": "36°C",
+          "detalle": "Máxima 36°C",
+          "fecha": "2026-12-20"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "41 km/h",
-          "detalle": "Ráfagas hasta 41 km/h",
+          "valor": "46 km/h",
+          "detalle": "Ráfagas hasta 46 km/h",
+          "fecha": "2026-12-20"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "48 km/h",
+          "detalle": "Ráfagas hasta 48 km/h",
           "fecha": "2026-12-21"
         },
         {
@@ -660,9 +556,95 @@
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "40°C",
+          "detalle": "Máxima 40°C",
+          "fecha": "2026-12-23"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
           "severidad": "ALTA",
-          "valor": "41°C",
-          "detalle": "Máxima 41°C",
+          "valor": "42°C",
+          "detalle": "Máxima 42°C",
+          "fecha": "2026-12-24"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
+          "fecha": "2026-12-24"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "ALTA",
+          "valor": "42°C",
+          "detalle": "Máxima 42°C",
+          "fecha": "2026-12-25"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "49 km/h",
+          "detalle": "Ráfagas hasta 49 km/h",
+          "fecha": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "zona": "Chalicán",
+      "provincia": "Jujuy",
+      "alertas": [
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "36°C",
+          "detalle": "Máxima 36°C",
+          "fecha": "2026-12-20"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "42 km/h",
+          "detalle": "Ráfagas hasta 42 km/h",
+          "fecha": "2026-12-20"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "36°C",
+          "detalle": "Máxima 36°C",
+          "fecha": "2026-12-21"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "45 km/h",
+          "detalle": "Ráfagas hasta 45 km/h",
+          "fecha": "2026-12-21"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "38°C",
+          "detalle": "Máxima 38°C",
+          "fecha": "2026-12-22"
+        },
+        {
+          "tipo": "Calor extremo",
+          "icono": "🌡️",
+          "severidad": "MEDIA",
+          "valor": "40°C",
+          "detalle": "Máxima 40°C",
           "fecha": "2026-12-23"
         },
         {
@@ -677,62 +659,24 @@
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "ALTA",
-          "valor": "42°C",
-          "detalle": "Máxima 42°C",
+          "valor": "41°C",
+          "detalle": "Máxima 41°C",
           "fecha": "2026-12-24"
         },
         {
           "tipo": "Calor extremo",
           "icono": "🌡️",
           "severidad": "ALTA",
-          "valor": "42°C",
-          "detalle": "Máxima 42°C",
+          "valor": "41°C",
+          "detalle": "Máxima 41°C",
           "fecha": "2026-12-25"
-        }
-      ]
-    },
-    {
-      "zona": "Chalicán",
-      "provincia": "Jujuy",
-      "alertas": [
+        },
         {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
+          "tipo": "Viento fuerte",
+          "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "38°C",
-          "detalle": "Máxima 38°C",
-          "fecha": "2026-12-21"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "MEDIA",
-          "valor": "37°C",
-          "detalle": "Máxima 37°C",
-          "fecha": "2026-12-22"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "ALTA",
-          "valor": "40°C",
-          "detalle": "Máxima 40°C",
-          "fecha": "2026-12-23"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "ALTA",
-          "valor": "42°C",
-          "detalle": "Máxima 42°C",
-          "fecha": "2026-12-24"
-        },
-        {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
-          "severidad": "ALTA",
-          "valor": "43°C",
-          "detalle": "Máxima 43°C",
+          "valor": "46 km/h",
+          "detalle": "Ráfagas hasta 46 km/h",
           "fecha": "2026-12-25"
         }
       ]
@@ -745,17 +689,41 @@
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
+          "valor": "44 km/h",
+          "detalle": "Ráfagas hasta 44 km/h",
+          "fecha": "2026-12-19"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "45 km/h",
+          "detalle": "Ráfagas hasta 45 km/h",
           "fecha": "2026-12-21"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "41 km/h",
-          "detalle": "Ráfagas hasta 41 km/h",
+          "valor": "42 km/h",
+          "detalle": "Ráfagas hasta 42 km/h",
+          "fecha": "2026-12-22"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "43 km/h",
+          "detalle": "Ráfagas hasta 43 km/h",
           "fecha": "2026-12-23"
+        },
+        {
+          "tipo": "Viento fuerte",
+          "icono": "💨",
+          "severidad": "MEDIA",
+          "valor": "47 km/h",
+          "detalle": "Ráfagas hasta 47 km/h",
+          "fecha": "2026-12-25"
         }
       ]
     },
@@ -764,27 +732,27 @@
       "provincia": "Jujuy",
       "alertas": [
         {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
+          "tipo": "Viento fuerte",
+          "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "36°C",
-          "detalle": "Máxima 36°C",
-          "fecha": "2026-12-24"
+          "valor": "40 km/h",
+          "detalle": "Ráfagas hasta 40 km/h",
+          "fecha": "2026-12-21"
         },
         {
           "tipo": "Viento fuerte",
           "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "42 km/h",
-          "detalle": "Ráfagas hasta 42 km/h",
-          "fecha": "2026-12-24"
+          "valor": "40 km/h",
+          "detalle": "Ráfagas hasta 40 km/h",
+          "fecha": "2026-12-22"
         },
         {
-          "tipo": "Calor extremo",
-          "icono": "🌡️",
+          "tipo": "Viento fuerte",
+          "icono": "💨",
           "severidad": "MEDIA",
-          "valor": "36°C",
-          "detalle": "Máxima 36°C",
+          "valor": "41 km/h",
+          "detalle": "Ráfagas hasta 41 km/h",
           "fecha": "2026-12-25"
         }
       ]
